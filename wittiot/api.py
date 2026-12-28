@@ -1501,7 +1501,7 @@ class API:
         else:
              return ""
         if unit=="0":
-            val=round(val/304.8,2)
+            val=round(val/304.8,4)
         else:
             val
         return val
@@ -1558,11 +1558,11 @@ class API:
         else:
             return ""
         if unit=="0":
-            val=round((val/ 33.86388),2)
+            val=round((val/ 33.86388),4)
         elif unit=="1":
             val
         else:
-            val=round((val*1.33322/ 33.86388),1)
+            val=round((val*1.33322/ 33.86388),4)
         return val
     def locval_topressmk2(self,val,unit):
         if val=="" or val =="--" or val =="--.-":
@@ -1592,7 +1592,7 @@ class API:
         else:
             return ""
         if unit=="0":
-            val=round((val/ 25.4),2)
+            val=round((val/ 25.4),4)
         return val
     def locval_tosr(self,val,unit):
         if val=="" or val =="--" or val =="--.-" or val =="---.-":
